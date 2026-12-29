@@ -18,6 +18,7 @@ Last updated: 2026-12-29
   - `ITSAppUsesNonExemptEncryption = false` set in `TTLCam/Info.plist`.
   - Bilingual Privacy Policy added in `PRIVACY.md`.
   - Ready-to-paste App Store Connect texts (EN + RU + App Review Notes) in `docs/app-store-metadata.md`.
+  - Designer 6.9" App Store preview mockups (`1320×2868`, opaque PNG, 5 RU + 5 EN slides) in `docs/app-store-screenshots/{ru,en}/`.
   - Verified clean Release archive (`xcodebuild archive` with `-validate-for-store`, 0 warnings).
 - **Owner's Primary Test Device**:
   - iPhone 14 Pro (`iPhone15,2`), UDID `00008120-001019200AE8201E`.
