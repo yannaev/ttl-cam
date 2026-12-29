@@ -1,0 +1,2 @@
+"NSCameraUsageDescription" = "TTL Cam нужен доступ к камере, чтобы делать временные снимки без сохранения в галерею «Фото».";
+"NSPhotoLibraryAddUsageDescription" = "TTL Cam запрашивает доступ только на запись и только при нажатии «В Фото».";

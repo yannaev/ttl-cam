@@ -1,0 +1,87 @@
+/* TTL Presets */
+"ttl.15m" = "15 min";
+"ttl.1h" = "1 hour";
+"ttl.24h" = "24 hours";
+"ttl.7d" = "7 days";
+"ttl.30d" = "30 days";
+"ttl.365d" = "365 days";
+
+/* Remaining Time */
+"remaining.less_than_minute" = "< 1 min";
+"remaining.minutes" = "%d min";
+"remaining.hours" = "%d h";
+"remaining.days" = "%d d";
+
+/* Image Quality */
+"quality.original" = "Original";
+"quality.2048" = "2048 px (Recommended)";
+"quality.1280" = "1280 px (Compact)";
+"quality.original.subtitle" = "Full sensor resolution. Best detail, larger file size when pasting into chats.";
+"quality.2048.subtitle" = "Crisp text and serial numbers with instant clipboard copy and fast upload to chats and AI.";
+"quality.1280.subtitle" = "Smallest file size for ultra-fast sending over slow connections.";
+
+/* Camera */
+"camera.flash" = "Flash";
+"camera.torch" = "Flashlight";
+"camera.shutter" = "Take Photo";
+"camera.flip" = "Switch Camera";
+"camera.aeaf_lock" = "AE/AF LOCK";
+"camera.simulator.label" = "SIMULATOR VIEWFINDER";
+"camera.permission.title" = "Camera Access Required";
+"camera.permission.message" = "Allow camera access in Settings so TTL Cam can take temporary photos without cluttering your Photos library.";
+"camera.permission.button" = "Open Settings";
+
+/* Toasts & Actions */
+"toast.copied" = "Copied";
+"toast.copied_multiple" = "Copied: %d";
+"toast.saved_temp" = "Saved temporarily";
+"toast.saved_photos" = "Saved";
+"action.copy" = "Copy";
+"action.share" = "Share";
+"action.save_to_photos" = "Save to Photos";
+"action.delete" = "Delete";
+
+/* Gallery */
+"gallery.title" = "Temporary Photos";
+"gallery.select" = "Select";
+"gallery.select_all" = "Select All";
+"gallery.deselect_all" = "Deselect";
+"gallery.selected_count" = "Selected: %d";
+"gallery.delete_all" = "Delete All";
+"gallery.delete_all.title" = "Delete all temporary photos?";
+"gallery.delete_all.message" = "This will immediately remove all photos stored in TTL Cam. This action cannot be undone.";
+"gallery.delete_all.confirm" = "Delete All Photos";
+"gallery.empty.title" = "No Temporary Photos";
+"gallery.empty.subtitle" = "Photos you take stay only inside TTL Cam and are automatically deleted after their TTL expires.";
+"gallery.empty.action" = "Open Camera";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.ttl.title" = "Photo Lifetime";
+"settings.ttl.header" = "Photo Lifetime (TTL)";
+"settings.ttl.picker" = "Auto-delete after";
+"settings.ttl.footer" = "Applies only to new photos. Existing photos keep the expiration time set when they were taken.";
+"settings.clipboard.header" = "Clipboard";
+"settings.clipboard.auto_copy" = "Auto-copy after shutter";
+"settings.clipboard.expire" = "Expire clipboard with TTL";
+"settings.clipboard.footer" = "Universal Clipboard is enabled so you can immediately paste photos on your Mac (⌘V).";
+"settings.quality.header" = "Quality & Size";
+"settings.quality.picker" = "Resolution";
+"settings.storage.header" = "Local Storage";
+"settings.storage.count" = "Temporary photos";
+"settings.privacy.title" = "On this iPhone only";
+"settings.privacy.subtitle" = "Excluded from iCloud Backup, no accounts, never added to the system Photos library.";
+
+/* Common & Errors */
+"common.cancel" = "Cancel";
+"common.close" = "Close";
+"common.done" = "Done";
+"common.ok" = "OK";
+"common.error" = "Error";
+"error.invalid_image" = "Could not read photo data.";
+"error.encoding_failed" = "Failed to process image.";
+"error.photos_denied" = "No permission to save to Photos. You can enable Add Photos Only in iOS Settings.";
+"error.save_failed" = "Could not save photo to Photos library.";
+"error.capture_in_progress" = "Capture already in progress.";
+"error.camera_unavailable" = "Camera is currently unavailable.";
+"error.empty_photo" = "Captured image was empty.";

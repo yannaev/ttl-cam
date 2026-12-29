@@ -1,0 +1,2 @@
+"NSCameraUsageDescription" = "TTL Cam needs camera access to take temporary photos without saving them to your Photos library.";
+"NSPhotoLibraryAddUsageDescription" = "TTL Cam requests write-only access only when you tap Save to Photos.";

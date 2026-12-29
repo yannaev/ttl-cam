@@ -1,0 +1,87 @@
+/* TTL Presets */
+"ttl.15m" = "15 мин";
+"ttl.1h" = "1 час";
+"ttl.24h" = "24 часа";
+"ttl.7d" = "7 дней";
+"ttl.30d" = "30 дней";
+"ttl.365d" = "365 дней";
+
+/* Remaining Time */
+"remaining.less_than_minute" = "< 1 мин";
+"remaining.minutes" = "%d мин";
+"remaining.hours" = "%d ч";
+"remaining.days" = "%d дн";
+
+/* Image Quality */
+"quality.original" = "Оригинал";
+"quality.2048" = "2048 px (Рекомендуется)";
+"quality.1280" = "1280 px (Компактный)";
+"quality.original.subtitle" = "Полное разрешение камеры. Максимум деталей, но больший размер файла при вставке в чаты.";
+"quality.2048.subtitle" = "Чёткий текст и серийные номера при мгновенном копировании и быстрой отправке в чаты и нейросети.";
+"quality.1280.subtitle" = "Минимальный размер файла для сверхбыстрой отправки по мобильной сети.";
+
+/* Camera */
+"camera.flash" = "Вспышка";
+"camera.torch" = "Фонарик";
+"camera.shutter" = "Сделать снимок";
+"camera.flip" = "Переключить камеру";
+"camera.aeaf_lock" = "ФИКСАЦИЯ ЭКСПОЗИЦИИ/ФОКУСА";
+"camera.simulator.label" = "КАМЕРА СИМУЛЯТОРА";
+"camera.permission.title" = "Нужен доступ к камере";
+"camera.permission.message" = "Разрешите доступ к камере в Настройках, чтобы делать временные снимки без захламления галереи «Фото».";
+"camera.permission.button" = "Открыть Настройки";
+
+/* Toasts & Actions */
+"toast.copied" = "Скопировано";
+"toast.copied_multiple" = "Скопировано: %d";
+"toast.saved_temp" = "Сохранено временно";
+"toast.saved_photos" = "Сохранено";
+"action.copy" = "Скопировать";
+"action.share" = "Поделиться";
+"action.save_to_photos" = "В Фото";
+"action.delete" = "Удалить";
+
+/* Gallery */
+"gallery.title" = "Временные фото";
+"gallery.select" = "Выбрать";
+"gallery.select_all" = "Выбрать все";
+"gallery.deselect_all" = "Снять всё";
+"gallery.selected_count" = "Выбрано: %d";
+"gallery.delete_all" = "Удалить всё";
+"gallery.delete_all.title" = "Удалить все временные фото?";
+"gallery.delete_all.message" = "Все снимки внутри TTL Cam будут немедленно удалены без возможности восстановления.";
+"gallery.delete_all.confirm" = "Удалить все снимки";
+"gallery.empty.title" = "Нет временных фото";
+"gallery.empty.subtitle" = "Сделанные снимки хранятся только внутри TTL Cam и автоматически удаляются по истечении заданного времени.";
+"gallery.empty.action" = "Открыть камеру";
+
+/* Settings */
+"settings.title" = "Настройки";
+"settings.ttl.title" = "Время жизни фото";
+"settings.ttl.header" = "Время жизни снимков (TTL)";
+"settings.ttl.picker" = "Удалять через";
+"settings.ttl.footer" = "Применяется только к новым снимкам. У уже снятых фото сохраняется время удаления, заданное при съёмке.";
+"settings.clipboard.header" = "Буфер обмена";
+"settings.clipboard.auto_copy" = "Копировать сразу после съёмки";
+"settings.clipboard.expire" = "Очищать буфер по истечении TTL";
+"settings.clipboard.footer" = "Включён Universal Clipboard — снятое фото можно сразу вставить на Mac (⌘V).";
+"settings.quality.header" = "Качество и размер";
+"settings.quality.picker" = "Разрешение";
+"settings.storage.header" = "Локальное хранилище";
+"settings.storage.count" = "Временные снимки";
+"settings.privacy.title" = "Только на этом iPhone";
+"settings.privacy.subtitle" = "Исключено из копий iCloud, без аккаунтов, не попадает в системную галерею «Фото».";
+
+/* Common & Errors */
+"common.cancel" = "Отмена";
+"common.close" = "Закрыть";
+"common.done" = "Готово";
+"common.ok" = "ОК";
+"common.error" = "Ошибка";
+"error.invalid_image" = "Не удалось прочитать данные изображения.";
+"error.encoding_failed" = "Не удалось обработать снимок.";
+"error.photos_denied" = "Нет доступа на сохранение в «Фото». Разрешите «Только добавление фото» в Настройках iOS.";
+"error.save_failed" = "Не удалось сохранить снимок в «Фото».";
+"error.capture_in_progress" = "Съёмка уже выполняется.";
+"error.camera_unavailable" = "Камера временно недоступна.";
+"error.empty_photo" = "Получен пустой снимок.";
