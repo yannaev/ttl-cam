@@ -3,7 +3,7 @@
 Living state of the project so any agent in a new conversation can pick up immediately.
 Last updated: 2026-12-29
 
-## Current Shipped State (v1.0)
+## Current Shipped State (v1.0 — App Store Ready)
 
 - **Repository**: `git@github.com:yannaev/ttl-cam.git`
 - **Bundle IDs**:
@@ -13,6 +13,12 @@ Last updated: 2026-12-29
   - Paid Apple Developer account: **Alexandr Yannaev**, Team ID `W8954KT34C` (`Apple Development: Alexandr Yannaev (DTM5JLBDM5)`).
   - Provisioning profile valid through `2027-08-12`.
   - No Apple notarization needed (iOS direct device install via Xcode / `devicectl`).
+- **App Store Preparation**:
+  - `TTLCam/PrivacyInfo.xcprivacy` added and bundled (`NSPrivacyTracking = false`, `UserDefaults` reason `CA92.1`).
+  - `ITSAppUsesNonExemptEncryption = false` set in `TTLCam/Info.plist`.
+  - Bilingual Privacy Policy added in `PRIVACY.md`.
+  - Ready-to-paste App Store Connect texts (EN + RU + App Review Notes) in `docs/app-store-metadata.md`.
+  - Verified clean Release archive (`xcodebuild archive` with `-validate-for-store`, 0 warnings).
 - **Owner's Primary Test Device**:
   - iPhone 14 Pro (`iPhone15,2`), UDID `00008120-001019200AE8201E`.
   - Release build tested and installed directly via `xcrun devicectl device install app`.

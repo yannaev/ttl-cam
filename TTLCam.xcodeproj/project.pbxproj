@@ -27,6 +27,7 @@
 		A063B7CBA98AFFFA24170E78 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 159DF878FC9394F53844FA21 /* Assets.xcassets */; };
 		0A8DCC99E67089785EA04486 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E9DFDB28F1467066D38330FC /* Localizable.strings */; };
 		794F9845710FC3918F76DEB2 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = DEE60EFF14F361AA298F691F /* InfoPlist.strings */; };
+		AA11BB22CC33DD44EE55FF01 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA11BB22CC33DD44EE55FF00 /* PrivacyInfo.xcprivacy */; };
 		15320D088DC698EB97329631 /* TTLCamControls.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 21575D1BFA369E6D48374A59 /* TTLCamControls.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		560F4D94A51A778DC9510FCC /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D3DAE7FD81DA69C7BDD1D49B /* WidgetKit.framework */; };
 		F21BB34B68AC6E5B70A94211 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B79AECB3A4D790BC560FB9ED /* SwiftUI.framework */; };
@@ -75,6 +76,7 @@
 		41F2DC6659D8C7C133DC6DC0 /* TTLCamControlWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TTLCamControlWidget.swift"; path = "TTLCamControls/TTLCamControlWidget.swift"; sourceTree = SOURCE_ROOT; };
 		159DF878FC9394F53844FA21 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = TTLCam/Assets.xcassets; sourceTree = SOURCE_ROOT; };
 		A2B83FD91D31EB5606EDEE5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = TTLCam/Info.plist; sourceTree = SOURCE_ROOT; };
+		AA11BB22CC33DD44EE55FF00 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = TTLCam/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
 		D6BDDCBB8AB37315131D75FC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = TTLCamControls/Info.plist; sourceTree = SOURCE_ROOT; };
 		79B44D5898CD3A5B672A97D5 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = TTLCam/Resources/en.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		4C030BCDB913F1917CE0665D /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = TTLCam/Resources/ru.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
@@ -127,6 +129,7 @@
 				03123D7D230C75C7EB1A9809 /* Resources */,
 				159DF878FC9394F53844FA21 /* Assets.xcassets */,
 				A2B83FD91D31EB5606EDEE5E /* Info.plist */,
+				AA11BB22CC33DD44EE55FF00 /* PrivacyInfo.xcprivacy */,
 			);
 			name = TTLCam;
 			sourceTree = "<group>";
@@ -302,6 +305,7 @@
 				A063B7CBA98AFFFA24170E78 /* Assets.xcassets in Resources */,
 				0A8DCC99E67089785EA04486 /* Localizable.strings in Resources */,
 				794F9845710FC3918F76DEB2 /* InfoPlist.strings in Resources */,
+				AA11BB22CC33DD44EE55FF01 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
